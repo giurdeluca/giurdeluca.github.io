@@ -10,8 +10,32 @@ pagination:
 taxonomies:
     tag: tags
 
-menu:
-    main:
+defaultContentLanguage: it
+defaultContentLanguageInSubdir: false   # l'italiano resta senza prefisso /it/
+
+languages:
+  it:
+    label: "Italiano"
+    weight: 1
+    menu:
+      main:
+        - name: Papers
+          url: papers/
+          weight: 2
+        - name: Talks
+          url: talks/
+          weight: 3
+        - name: Blog
+          url: blog/
+          weight: 4
+        - name: Tags
+          url: tags/
+          weight: 5
+  en:
+    label: "English"
+    weight: 2
+    menu:
+      main:
         - name: Papers
           url: papers/
           weight: 2

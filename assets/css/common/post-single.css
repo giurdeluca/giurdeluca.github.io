@@ -384,6 +384,34 @@ a[href^="#fn:"]:hover, a[href^="#fnref:"]:hover {
     color: var(--purple);
 }
 
+/* Language switch button */
+.lang-switch {
+    display: inline-flex;
+    gap: 6px;
+    margin-left: 8px;
+}
+
+.lang-switch li {
+    display: inline-block;
+}
+
+.lang-switch a {
+    display: inline-block;
+    padding: 0 10px;
+    line-height: 26px;
+    font-size: var(--meta-size);
+    color: var(--secondary);
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: all .15s ease-in-out;
+}
+
+.lang-switch a:hover {
+    background: var(--graypurple);
+    border-color: var(--purple);
+}
+
 /* Misc */
 
 h1>a>svg {

@@ -1,0 +1,9 @@
+{{- if .IsTranslated -}}
+<ul class="lang-switch">
+  {{- range .Translations }}
+  <li>
+    <a href="{{ .Permalink }}">{{ .Lang | upper }}</a>
+  </li>
+  {{- end }}
+</ul>
+{{- end -}}
