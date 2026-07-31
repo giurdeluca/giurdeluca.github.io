@@ -26,7 +26,7 @@ Fermarsi è anche bello per festeggiare i propri traguardi, quelli che vengono v
 Ecco, la settimana scorsa è stato un tour de force tra la breve parentesi in Italia e la competizione a cui ho partecipato, e mi sono accorta solo una volta tornata a Nijmegen (dove sto svolgendo il periodo all'estero) che mi sono dimenticata di festeggiare!
 Ma festeggiare cosa?
 - Il primo mese da sola della mia vita (lo so, 28 anni è un po' tardi ma meglio tardi che mai)
-- Il primo mese all'estero (sono a Nijmegen (NL), nel gruppo lungai del [DIAG](), al Radboudumc, per lavorare ad un modello di predizione di malignità dei noduli polmonari)
+- Il primo mese all'estero (sono a Nijmegen (NL), nel gruppo lungai del [DIAG](https://www.diagnijmegen.nl/), al Radboudumc, per lavorare ad un modello di predizione di malignità dei noduli polmonari)
 - Il primo tiramisù in cui la crema impazzisce ma che trasformato in gelato è poi un capolavoro
 - Le nuove amicizie che sto costruendo e quelle che esistono da sempre
 - I nuovi progetti e le nuove idee che stanno nascendo (come se non bastassero quelli in corso)
