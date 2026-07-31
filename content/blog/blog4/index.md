@@ -30,3 +30,7 @@ A quanto pare questo approccio funziona anche quando si tratta di studiare, o al
 E allora ricomincio da qui, pronta per cominciare a scrivere la tesi 'un porcellino d'india alla volta'.  
 
 Giulia
+
+---
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4xi5wTofm7g5KQNHEAkvdS?utm_source=generator&theme=0&si=5abcdeb304cf46ed" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
