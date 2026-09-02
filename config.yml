@@ -94,13 +94,13 @@ params:
 
     socialIcons:
         - name: CV
-          url: DeLuca_fullCV_sept2026_eng.pdf
+          url: /DeLuca_fullCV_sept2026_eng.pdf
         - name: Email
           url: mailto:giulia.deluca19@unibo.it
         - name: Location
-          url: location/
+          url: /location/
         - name: Office Hours
-          url: officehours/
+          url: /officehours/
         - name: Google Scholar
           url: https://scholar.google.com/citations?user=HmCVrxIAAAAJ&hl=en
         - name: GitHub
